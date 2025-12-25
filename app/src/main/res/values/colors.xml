@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="layout_background">#09122C</color>
+    <color name="card_background">#3F5283</color>
+    <color name="text_hint">#DB3B7B</color>
+    <color name="under_weight">#C5841F</color>
+    <color name="normal">#25B12F</color>
+    <color name="over_weight">#AD5050</color>
+    <color name="obese">#F60606</color>
+</resources>
